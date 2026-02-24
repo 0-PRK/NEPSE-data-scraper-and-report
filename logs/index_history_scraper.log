@@ -1,0 +1,28 @@
+2026-02-22 15:25:39,014 - ERROR - Could not find CSRF token.
+2026-02-22 15:25:39,015 - CRITICAL - Aborting: Could not get CSRF token.
+2026-02-22 15:26:50,162 - INFO - Starting scrape for NEPSE Index from 2014-05-05 to 2026-02-22
+2026-02-22 15:26:51,695 - ERROR - Network error during AJAX request: 404 Client Error: Not Found for url: https://www.sharesansar.com/index-history
+2026-02-22 15:26:51,695 - WARNING - No data was scraped.
+2026-02-22 15:27:24,427 - INFO - Starting scrape for NEPSE Index from 2014-05-05 to 2026-02-22
+2026-02-22 15:27:25,894 - CRITICAL - Failed to get initial page or CSRF token: name 'BeautifulSoup' is not defined
+2026-02-22 15:27:48,326 - INFO - Starting scrape for NEPSE Index from 2014-05-05 to 2026-02-22
+2026-02-22 15:27:49,875 - CRITICAL - Failed to get initial page or CSRF token: 'NoneType' object has no attribute 'get'
+2026-02-22 15:28:23,952 - INFO - Starting scrape for NEPSE Index from 2014-05-05 to 2026-02-22
+2026-02-22 15:28:25,424 - WARNING - API returned 0 total records for the date range.
+2026-02-22 15:28:25,424 - WARNING - No data was scraped.
+2026-02-22 15:29:01,778 - INFO - Fetching initial page to get CSRF token from https://www.sharesansar.com/index-history-data
+2026-02-22 15:29:03,241 - CRITICAL - Failed to get initial page or CSRF token: 'NoneType' object has no attribute 'get'
+2026-02-22 15:30:31,587 - ERROR - Could not find CSRF token in meta tag.
+2026-02-22 15:30:31,588 - CRITICAL - Aborting: Could not get CSRF token.
+2026-02-22 15:31:36,475 - INFO - Fetching initial page to get CSRF token from https://www.sharesansar.com/index-history-data
+2026-02-22 15:31:38,479 - INFO - Successfully fetched CSRF token from meta tag.
+2026-02-22 15:31:38,481 - INFO - Starting scrape for NEPSE Index from 2014-05-05 to 2026-02-22
+2026-02-22 15:31:40,105 - ERROR - Network error during AJAX request: 405 Client Error: Method Not Allowed for url: https://www.sharesansar.com/index-history-data
+2026-02-22 15:31:40,105 - WARNING - No data was scraped.
+2026-02-22 15:32:22,296 - INFO - Starting scrape for NEPSE Index from 2014-05-05 to 2026-02-22
+2026-02-22 15:32:23,742 - WARNING - API returned 0 total records for the date range 2014-05-05 to 2026-02-22.
+2026-02-22 15:32:23,742 - WARNING - No data was scraped.
+2026-02-22 15:36:13,216 - CSRF meta tag not found.
+2026-02-22 15:36:13,216 - Aborting: Could not get CSRF token.
+2026-02-24 10:53:07,529 - CSRF meta tag not found.
+2026-02-24 10:53:07,529 - Aborting: Could not get CSRF token.

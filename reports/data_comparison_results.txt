@@ -1,0 +1,628 @@
+--- Date Presence Comparison ---
+2026-02-23 | Present in: [sharesansar_daily] | Missing in: [merolagani_gemini, merolagani_manual, sharesansar_index]
+2026-02-22 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2022-09-16 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2022-09-02 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2022-08-26 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2022-08-05 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2022-07-29 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2022-07-22 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2022-07-15 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2022-07-08 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2022-07-01 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2022-06-24 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2022-06-17 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2022-06-10 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2022-06-03 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2022-05-27 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2022-05-20 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2020-08-30 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2020-08-26 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2020-07-26 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2019-09-12 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2019-01-22 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2019-01-14 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2018-11-11 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2018-08-22 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2018-04-04 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2018-01-28 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2017-10-17 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2017-08-31 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2017-07-19 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2017-07-18 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2017-04-13 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2017-04-11 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2017-04-04 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2017-03-29 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2017-03-23 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2017-03-06 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2017-03-05 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2017-02-14 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2017-02-01 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2017-01-11 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2016-11-30 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2016-08-10 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2016-08-09 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2016-08-08 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2016-04-05 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2016-02-21 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2016-01-03 | Present in: [merolagani_gemini, merolagani_manual, sharesansar_daily] | Missing in: [sharesansar_index]
+2015-12-23 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2015-12-22 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2015-12-21 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2015-12-20 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2015-11-03 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2015-11-02 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2015-11-01 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2015-06-01 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2014-07-01 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2014-06-29 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2014-06-24 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2014-06-01 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2014-05-28 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2014-05-27 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2014-05-22 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2014-05-21 | Present in: [merolagani_gemini, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_manual]
+2014-05-15 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2014-05-13 | Present in: [sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini, merolagani_manual]
+2014-05-12 | Present in: [merolagani_manual, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini]
+2014-05-11 | Present in: [merolagani_manual, sharesansar_daily, sharesansar_index] | Missing in: [merolagani_gemini]
+
+--- Date Presence Comparison Finished ---
+
+--- Floorsheet Trade Comparison ---
+
+--- Mismatch found for 2023-12-20 ---
+  > 500 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2023-12-19 ---
+  > 500 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2023-06-04 ---
+  > 500 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2023-05-21 ---
+  > 500 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2023-05-18 ---
+  > 500 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2023-05-14 ---
+  > 500 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2023-05-11 ---
+  > 500 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2023-05-08 ---
+  > 500 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2023-03-22 ---
+  > 500 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2023-03-20 ---
+  > 500 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2023-03-15 ---
+  > 500 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2023-03-14 ---
+  > 500 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2023-03-12 ---
+  > 500 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2023-03-09 ---
+  > 500 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2023-03-07 ---
+  > 500 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2023-02-16 ---
+  > 35043 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 1 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2022-01-12 ---
+  > 740 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-09-01 ---
+  > 342 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-08-29 ---
+  > 72512 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-08-24 ---
+  > 86274 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-08-19 ---
+  > 56956 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-08-18 ---
+  > 57948 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-08-17 ---
+  > 55675 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-08-16 ---
+  > 9593 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-08-15 ---
+  > 116482 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-08-12 ---
+  > 102043 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-08-11 ---
+  > 87670 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-08-10 ---
+  > 113878 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-08-09 ---
+  > 80852 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-08-08 ---
+  > 26921 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-08-05 ---
+  > 129451 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-08-04 ---
+  > 142257 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-08-03 ---
+  > 99326 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-08-02 ---
+  > 98424 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-08-01 ---
+  > 39908 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-07-29 ---
+  > 27680 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-07-28 ---
+  > 122168 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-07-27 ---
+  > 63536 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-07-26 ---
+  > 60212 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-07-25 ---
+  > 69279 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-07-22 ---
+  > 45756 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-07-20 ---
+  > 14968 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-07-19 ---
+  > 38297 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-07-18 ---
+  > 47279 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-07-15 ---
+  > 4772 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-06-22 ---
+  > 32543 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-06-21 ---
+  > 50292 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-06-20 ---
+  > 58214 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-06-17 ---
+  > 62481 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-06-16 ---
+  > 107198 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-06-15 ---
+  > 112188 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-06-14 ---
+  > 127312 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-06-13 ---
+  > 141310 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-06-10 ---
+  > 151593 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-06-09 ---
+  > 151156 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-06-08 ---
+  > 147618 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-06-06 ---
+  > 5560 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-05-30 ---
+  > 10037 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-05-19 ---
+  > 66275 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-05-18 ---
+  > 62300 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-05-17 ---
+  > 49347 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-05-16 ---
+  > 63992 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-05-13 ---
+  > 50088 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-05-12 ---
+  > 36199 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-05-11 ---
+  > 45336 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-05-10 ---
+  > 34638 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-05-09 ---
+  > 60888 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-05-06 ---
+  > 141 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-05-05 ---
+  > 10271 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-05-03 ---
+  > 983 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-05-02 ---
+  > 15904 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-04-25 ---
+  > 37981 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-04-22 ---
+  > 9108 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-04-20 ---
+  > 45690 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-04-19 ---
+  > 56342 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-04-18 ---
+  > 90950 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-04-13 ---
+  > 55830 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-04-12 ---
+  > 61606 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-04-07 ---
+  > 56291 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-04-06 ---
+  > 61624 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-04-05 ---
+  > 55978 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-04-01 ---
+  > 54529 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-03-31 ---
+  > 48308 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-03-30 ---
+  > 66318 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2021-02-07 ---
+  > 72759 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2021-02-03 ---
+  > 65631 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2021-02-02 ---
+  > 41634 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2021-02-01 ---
+  > 16836 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2021-01-31 ---
+  > 42430 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2021-01-28 ---
+  > 34341 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2021-01-05 ---
+  > 19014 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2020-09-28 ---
+  > 26870 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2020-09-23 ---
+  > 31953 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2020-09-22 ---
+  > 46519 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2020-09-16 ---
+  > 25049 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2020-09-15 ---
+  > 24344 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2020-09-14 ---
+  > 39460 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2020-09-13 ---
+  > 28345 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2020-09-10 ---
+  > 20945 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2020-09-09 ---
+  > 16417 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2020-09-08 ---
+  > 9133 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2020-09-07 ---
+  > 10395 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2020-09-06 ---
+  > 23109 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2020-09-03 ---
+  > 21664 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2020-09-02 ---
+  > 42143 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2020-08-31 ---
+  > 24046 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2020-08-27 ---
+  > 6557 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2019-08-01 ---
+  > 6394 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2019-07-17 ---
+  > 3336 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2018-12-31 ---
+  > 754 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2018-12-25 ---
+  > 2886 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2018-12-23 ---
+  > 5201 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2018-12-18 ---
+  > 3142 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2018-12-17 ---
+  > 3650 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 3650 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2018-12-09 ---
+  > 956 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2018-11-13 ---
+  > 752 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2018-09-16 ---
+  > 6875 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2018-07-05 ---
+  > 1685 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 489 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2018-07-03 ---
+  > 496 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2018-07-01 ---
+  > 487 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2018-06-27 ---
+  > 487 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2018-06-25 ---
+  > 493 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2018-06-24 ---
+  > 696 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2018-06-21 ---
+  > 1408 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2018-06-20 ---
+  > 762 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2018-06-19 ---
+  > 1409 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2018-06-18 ---
+  > 2403 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2018-06-17 ---
+  > 2777 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2018-06-14 ---
+  > 4202 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2018-06-13 ---
+  > 3494 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2018-06-10 ---
+  > 5677 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2018-06-07 ---
+  > 496 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2017-11-08 ---
+  > 833 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2017-11-05 ---
+  > 3508 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2017-03-22 ---
+  > 610 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2017-03-07 ---
+  > 411 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2017-02-13 ---
+  > 5293 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2016-01-14 ---
+  > 1151 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2016-01-12 ---
+  > 1397 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2016-01-03 ---
+  > 53 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2015-12-31 ---
+  > 757 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2015-12-29 ---
+  > 969 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2015-12-28 ---
+  > 758 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2015-12-27 ---
+  > 1151 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2015-12-24 ---
+  > 3865 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2015-11-25 ---
+  > 881 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2015-11-24 ---
+  > 361 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2015-11-10 ---
+  > 762 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2015-11-09 ---
+  > 1007 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2015-11-08 ---
+  > 543 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2015-11-05 ---
+  > 916 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2015-11-04 ---
+  > 576 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2015-10-29 ---
+  > 496 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2015-10-28 ---
+  > 489 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 500 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2015-07-23 ---
+  > 482 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2015-07-15 ---
+  > 484 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2015-07-14 ---
+  > 495 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2015-03-17 ---
+  > 497 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2015-03-16 ---
+  > 497 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2015-03-15 ---
+  > 496 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2015-03-12 ---
+  > 495 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2015-03-11 ---
+  > 486 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2015-03-10 ---
+  > 499 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2014-08-05 ---
+  > 493 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2014-08-04 ---
+  > 496 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2014-07-30 ---
+  > 496 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2014-07-24 ---
+  > 498 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2014-06-12 ---
+  > 483 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2014-06-10 ---
+  > 496 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2014-06-04 ---
+  > 678 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 471 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2014-06-02 ---
+  > 1208 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2014-05-26 ---
+  > 1827 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2014-05-25 ---
+  > 2518 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2014-05-20 ---
+  > 1736 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 492 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Mismatch found for 2014-05-19 ---
+  > 2369 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+
+--- Mismatch found for 2014-05-18 ---
+  > 1795 transactions in 'merolagani_gemini' are MISSING from 'merolagani_manual'
+  > 495 transactions in 'merolagani_manual' are MISSING from 'merolagani_gemini'
+
+--- Floorsheet Trade Comparison Finished ---

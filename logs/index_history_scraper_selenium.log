@@ -1,0 +1,71 @@
+2026-02-22 15:39:28,956 - INFO - ====== WebDriver manager ======
+2026-02-22 15:39:29,851 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-22 15:39:30,292 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-22 15:39:30,666 - INFO - There is no [win64] chromedriver "145.0.7632.77" for browser google-chrome "145.0.7632" in cache
+2026-02-22 15:39:30,666 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-22 15:39:31,660 - INFO - WebDriver version 145.0.7632.77 selected
+2026-02-22 15:39:31,666 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/145.0.7632.77/win32/chromedriver-win32.zip
+2026-02-22 15:39:31,668 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/145.0.7632.77/win32/chromedriver-win32.zip
+2026-02-22 15:39:32,106 - INFO - Driver downloading response is 200
+2026-02-22 15:39:33,743 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-22 15:39:34,256 - INFO - Driver has been saved in cache [C:\Users\prana\.wdm\drivers\chromedriver\win64\145.0.7632.77]
+2026-02-22 15:39:36,684 - INFO - Navigating to https://www.sharesansar.com/index-history-data
+2026-02-22 15:39:40,689 - INFO - Setting date range...
+2026-02-22 15:39:40,771 - INFO - Search submitted. Waiting for table to load...
+2026-02-22 15:39:45,823 - INFO - Selected 50 entries per page.
+2026-02-22 15:39:48,883 - INFO - Scraped 50 rows. Total: 50
+2026-02-22 15:39:51,127 - INFO - Scraped 50 rows. Total: 100
+2026-02-22 15:39:53,258 - INFO - Scraped 50 rows. Total: 150
+2026-02-22 15:39:55,381 - INFO - Scraped 50 rows. Total: 200
+2026-02-22 15:39:57,486 - INFO - Scraped 50 rows. Total: 250
+2026-02-22 15:39:59,577 - INFO - Scraped 50 rows. Total: 300
+2026-02-22 15:40:01,655 - INFO - Scraped 50 rows. Total: 350
+2026-02-22 15:40:03,734 - INFO - Scraped 50 rows. Total: 400
+2026-02-22 15:40:05,809 - INFO - Scraped 50 rows. Total: 450
+2026-02-22 15:40:07,898 - INFO - Scraped 50 rows. Total: 500
+2026-02-22 15:40:09,978 - INFO - Scraped 50 rows. Total: 550
+2026-02-22 15:40:12,061 - INFO - Scraped 50 rows. Total: 600
+2026-02-22 15:40:14,137 - INFO - Scraped 50 rows. Total: 650
+2026-02-22 15:40:16,209 - INFO - Scraped 50 rows. Total: 700
+2026-02-22 15:40:18,321 - INFO - Scraped 50 rows. Total: 750
+2026-02-22 15:40:20,407 - INFO - Scraped 50 rows. Total: 800
+2026-02-22 15:40:22,493 - INFO - Scraped 50 rows. Total: 850
+2026-02-22 15:40:24,576 - INFO - Scraped 50 rows. Total: 900
+2026-02-22 15:40:26,655 - INFO - Scraped 50 rows. Total: 950
+2026-02-22 15:40:28,734 - INFO - Scraped 50 rows. Total: 1000
+2026-02-22 15:40:30,814 - INFO - Scraped 50 rows. Total: 1050
+2026-02-22 15:40:32,898 - INFO - Scraped 50 rows. Total: 1100
+2026-02-22 15:40:34,988 - INFO - Scraped 50 rows. Total: 1150
+2026-02-22 15:40:37,114 - INFO - Scraped 50 rows. Total: 1200
+2026-02-22 15:40:39,195 - INFO - Scraped 50 rows. Total: 1250
+2026-02-22 15:40:41,290 - INFO - Scraped 50 rows. Total: 1300
+2026-02-22 15:40:43,365 - INFO - Scraped 50 rows. Total: 1350
+2026-02-22 15:40:45,439 - INFO - Scraped 50 rows. Total: 1400
+2026-02-22 15:40:47,516 - INFO - Scraped 50 rows. Total: 1450
+2026-02-22 15:40:49,590 - INFO - Scraped 50 rows. Total: 1500
+2026-02-22 15:40:51,676 - INFO - Scraped 50 rows. Total: 1550
+2026-02-22 15:40:53,754 - INFO - Scraped 50 rows. Total: 1600
+2026-02-22 15:40:55,849 - INFO - Scraped 50 rows. Total: 1650
+2026-02-22 15:40:57,923 - INFO - Scraped 50 rows. Total: 1700
+2026-02-22 15:41:00,000 - INFO - Scraped 50 rows. Total: 1750
+2026-02-22 15:41:02,077 - INFO - Scraped 50 rows. Total: 1800
+2026-02-22 15:41:04,155 - INFO - Scraped 50 rows. Total: 1850
+2026-02-22 15:41:06,234 - INFO - Scraped 50 rows. Total: 1900
+2026-02-22 15:41:08,304 - INFO - Scraped 50 rows. Total: 1950
+2026-02-22 15:41:10,382 - INFO - Scraped 50 rows. Total: 2000
+2026-02-22 15:41:12,459 - INFO - Scraped 50 rows. Total: 2050
+2026-02-22 15:41:14,535 - INFO - Scraped 50 rows. Total: 2100
+2026-02-22 15:41:16,610 - INFO - Scraped 50 rows. Total: 2150
+2026-02-22 15:41:18,685 - INFO - Scraped 50 rows. Total: 2200
+2026-02-22 15:41:20,756 - INFO - Scraped 50 rows. Total: 2250
+2026-02-22 15:41:22,833 - INFO - Scraped 50 rows. Total: 2300
+2026-02-22 15:41:24,909 - INFO - Scraped 50 rows. Total: 2350
+2026-02-22 15:41:26,987 - INFO - Scraped 50 rows. Total: 2400
+2026-02-22 15:41:29,059 - INFO - Scraped 50 rows. Total: 2450
+2026-02-22 15:41:31,138 - INFO - Scraped 50 rows. Total: 2500
+2026-02-22 15:41:33,211 - INFO - Scraped 50 rows. Total: 2550
+2026-02-22 15:41:35,287 - INFO - Scraped 50 rows. Total: 2600
+2026-02-22 15:41:37,364 - INFO - Scraped 50 rows. Total: 2650
+2026-02-22 15:41:39,437 - INFO - Scraped 45 rows. Total: 2695
+2026-02-22 15:41:39,447 - INFO - Reached last page.
+2026-02-22 15:41:41,893 - INFO - Successfully saved 2695 records to data/nepse_index_history.csv
