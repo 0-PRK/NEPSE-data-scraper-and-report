@@ -1,4 +1,13 @@
-﻿data/
+data/
+logs/
+src/scrapers/
+src/validation/
 __pycache__/
 *.pyc
 .env
+database/
+*.db
+*.sql
+node_modules/
+dist/
+build/

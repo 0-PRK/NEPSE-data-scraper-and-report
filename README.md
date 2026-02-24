@@ -69,10 +69,12 @@ Scanning 81M records is resource-intensive. Our engine:
 
 Looking for the most accurate NEPSE dataset for backtesting, machine learning, or financial analysis? Let's build the future of Nepali FinTech together.
 
-- **Developer**: [Your Name]
+- **Developer**: Pranaw Raj Kafle
 - **Project**: NEPSE Edge Suite
-- **Email**: [Your Email]
-- **LinkedIn**: [Your Profile]
+- **Email**: pranawrajkafle.prk@gmail.com
+- **LinkedIn**: https://www.linkedin.com/in/pranaw-raj-kafle/
+- **WebSite**: https://www.pranawrajkafle.com.np/
+
 
 ---
 *Disclaimer: This tool is for educational and research purposes. Data is sourced from publicly available information.*
